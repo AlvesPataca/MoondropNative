@@ -1,0 +1,44 @@
+# This workspace contains private Android reverse-engineering and device data.
+# Publish only the explicitly allowed release sources below.
+/*
+!/.gitignore
+!/README.md
+!/CHANGELOG.md
+!/THIRD_PARTY_NOTICES.md
+!/App/
+
+# App release source allowlist
+/App/*
+!/App/AndroidManifest.xml
+!/App/build.ps1
+!/App/src/
+!/App/aidl/
+!/App/lib/
+/App/src/**
+!/App/src/**
+/App/aidl/**
+!/App/aidl/**
+/App/lib/*
+!/App/lib/api-unpacked/
+!/App/lib/provider-unpacked/
+!/App/lib/aidl-unpacked/
+/App/lib/api-unpacked/*
+!/App/lib/api-unpacked/classes.jar
+/App/lib/provider-unpacked/*
+!/App/lib/provider-unpacked/classes.jar
+/App/lib/aidl-unpacked/*
+!/App/lib/aidl-unpacked/classes.jar
+
+# Never publish local builds, evidence, backups, signing material, or diagnostics.
+**/build/
+**/output/
+**/evidence/
+**/*.jks
+**/*.keystore
+**/*.apk
+**/*.aab
+**/*.idsig
+**/*.log
+**/*dump*
+**/*metadata*backup*
+IMPLEMENTATION-STATUS.md
